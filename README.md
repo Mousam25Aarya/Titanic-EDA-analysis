@@ -42,15 +42,6 @@ data/
 notebooks/
 reports/
 README.md
-```
-
----
-
-## 📈 Visualizations
-
-(Add your graph screenshots here)
-
----
 
 ## 📄 Output
 
